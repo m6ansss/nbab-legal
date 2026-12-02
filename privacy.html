@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>N밥 (kr.nbap.app) 개인정보처리방침</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", sans-serif; line-height: 1.7; color: #1e293b; background: #f8fafc; margin: 0; padding: 24px 16px; }
+    main { max-width: 760px; margin: 0 auto; background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px 24px; }
+    h1 { font-size: 22px; margin: 0 0 6px; color: #0f172a; }
+    .meta { font-size: 13px; color: #64748b; margin-bottom: 22px; }
+    h2 { font-size: 16px; margin: 22px 0 8px; color: #312e81; }
+    p, li { font-size: 14px; }
+    ul { padding-left: 20px; }
+    .box { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 12px; padding: 12px 14px; font-size: 13.5px; color: #065f46; margin: 16px 0; }
+    footer { margin-top: 28px; padding-top: 16px; border-top: 1px solid #e2e8f0; font-size: 13px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>N밥 (kr.nbap.app) 개인정보처리방침</h1>
+    <div class="meta">시행일: 2026년 12월 1일 · 문의: official.nbab@gmail.com</div>
+
+    <div class="box">
+      <strong>핵심 원칙:</strong> N밥은 만 14세 이상만 가입할 수 있으며, 은행명·계좌번호·은행 비밀번호 등 금융 개인정보를 서버 DB와 로컬 캐시에 절대 저장하지 않습니다.
+    </div>
+
+    <h2>제1조 (개인정보의 수집 항목, 이용 연령 및 수집 시점)</h2>
+    <p>1. N밥(이하 "서비스")은 만 14세 이상 이용자를 대상으로 하며, 만 14세 미만 아동의 개인정보를 수집하지 않습니다.</p>
+    <p>2. 서비스는 개인정보 최소 수집 원칙에 따라 회원가입 및 서비스 제공에 반드시 필요한 항목만 수집합니다.</p>
+    <ul>
+      <li><strong>필수 항목:</strong> 이메일 주소, 비밀번호(단방향 암호화 처리), 닉네임, 주 활동 지역</li>
+      <li><strong>선택 항목(영수증 스캔 시):</strong> 촬영 또는 선택한 영수증 이미지 — 기기 내 온디바이스 OCR로 메뉴·금액만 추출한 뒤 즉시 폐기하며 원본 사진은 서버로 전송하거나 저장하지 않습니다.</li>
+      <li><strong>앱 안정성 진단(선택):</strong> 예기치 못한 앱 오류 발생 시 개인정보·계좌번호·토큰을 마스킹한 비민감 예외 정보만 수집합니다.</li>
+    </ul>
+    <p>3. 회원가입 시 입력한 정보는 발송된 인증 이메일의 [인증 및 가입 동의] 링크 클릭 또는 6자리 인증 코드 입력을 통해 본인 이메일 인증을 완료한 시점에만 회원 데이터베이스에 최종 저장됩니다.</p>
+
+    <h2>제2조 (금융 개인정보 DB 미저장 원칙)</h2>
+    <p>1. 서비스는 로그인 필수 정보 외에 은행명, 계좌번호, 은행 비밀번호, 카드번호 등 어떠한 금융 개인정보도 데이터베이스(DB)에 수집·저장하지 않으며 로컬 캐시에도 기록하지 않습니다.</p>
+    <p>2. 식사 후 방장이 정산 화면에서 1회성으로 입력한 계좌번호는 방장 전용 비공개 실시간 채널(메모리 전용)을 통해 현재 참여자 화면에만 일시적으로 전달되며, 공유 종료 또는 화면 종료 시 메모리에서 즉시 삭제됩니다.</p>
+
+    <h2>제3조 (개인정보의 이용 목적)</h2>
+    <ul>
+      <li>만 14세 이상 본인 이메일 확인, 회원 식별 및 부정 이용 방지</li>
+      <li>밥모임 방 개설·참여, 실시간 채팅, 식당 확정, 1/N 정산 상태 관리 및 알림 제공</li>
+      <li>이용자 신고·차단·자동 제한 처리 및 서비스 보안 유지</li>
+    </ul>
+
+    <h2>제4조 (로컬 최소 텍스트 캐시 및 앱 삭제 시 자동 파기)</h2>
+    <p>1. 로그인 인증 세션은 기기 암호화 보안 저장소(iOS Keychain / Android EncryptedSharedPreferences)에만 저장됩니다.</p>
+    <p>2. 원활한 화면 표시를 위해 앱 전용 내부 캐시 공간(Android cacheDir / iOS Library/Caches, 클라우드 백업 제외)에 8KB 이하의 최소 비민감 텍스트 캐시만 저장합니다.</p>
+    <p>3. 로컬 텍스트 캐시에는 비밀번호·토큰·계좌번호가 절대 기록되지 않으며, 로그아웃·회원 탈퇴 시 즉시 삭제되고 앱 삭제 시 모바일 OS에 의해 함께 완전 삭제됩니다.</p>
+
+    <h2>제5조 (최소 기기 권한, 제3자 제공 금지 및 처리 위탁·국외 이전)</h2>
+    <p>1. 서비스는 영수증 촬영을 위한 카메라 권한만 요청하며, 위치(GPS)·연락처 등 불필요한 권한을 요구하지 않습니다.</p>
+    <p>2. 서비스는 이용자의 개인정보를 제3자에게 판매하거나 제공하지 않습니다. 전국 식당 검색 시 입력한 검색어만 지도 검색 프록시로 전달되며 개인식별정보는 포함되지 않습니다.</p>
+    <p>3. 안정적인 클라우드 인증 및 데이터베이스 운영을 위해 아래 수탁사에 개인정보 처리를 위탁(국외 클라우드 서버 보관 포함)하고 있으며, 회원 탈퇴 시 즉시 파기됩니다.</p>
+    <ul>
+      <li><strong>수탁업체:</strong> Supabase Inc. (클라우드 인증·데이터베이스·실시간 통신 인프라, 미국/AWS 글로벌 리전)</li>
+      <li><strong>이전 항목:</strong> 제1조의 필수 회원정보 및 서비스 이용 기록(금융정보 제외)</li>
+    </ul>
+
+    <h2>제6조 (보유 기간, 자동 정리 및 즉시 회원 탈퇴)</h2>
+    <p>1. 개인정보 및 식사 기록은 회원 탈퇴 시까지 보유하며, 마이페이지 → 회원 탈퇴 시 프로필·알림·로컬 캐시·기기 정보가 즉시 삭제·익명화되고 인증 계정까지 영구 파기됩니다.</p>
+    <p>2. 완료·취소된 모임방의 채팅 메시지는 30일 경과 후 자동 정리되며, 정산 무결성 유지를 위한 서버 내부 감사 로그(금융정보 미포함)는 90일 경과 후 자동 삭제됩니다.</p>
+
+    <h2>제7조 (이용자의 권리 및 개인정보 보호책임자·문의처)</h2>
+    <p>이용자는 언제든지 마이페이지에서 자신의 프로필 정보를 수정하거나 회원 탈퇴를 통해 개인정보 처리를 즉시 중단할 수 있습니다.</p>
+    <p><strong>개인정보 보호책임자 및 고객 문의:</strong> <a href="mailto:official.nbab@gmail.com">official.nbab@gmail.com</a></p>
+
+    <footer>
+      <a href="./terms.html">서비스 이용약관 보기</a> · © N밥 (kr.nbap.app)
+    </footer>
+  </main>
+</body>
+</html>
